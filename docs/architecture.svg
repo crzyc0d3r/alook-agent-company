@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="625" height="529" viewBox="0 0 625 529" role="img" aria-labelledby="title description">
+  <title id="title">Atlas reports to the human owner, Mara coordinates the project, and Theo and Ren report to Mara.</title>
+  <desc id="description">Human → Atlas · CEO Single point of contact. Atlas · CEO Single point of contact → Mara · Project manager Writes specifications and routes work. Mara · Project manager Writes specifications and routes work → Theo · Engineer Builds and maintains the tracker. Mara · Project manager Writes specifications and routes work → Ren · Operations Monitors output and reports changes.</desc>
+  <style>
+    svg{--bg:#f8fafc;--outline:#c8d7e6;--surface:#fff;--ink:#102947;--soft:#38516c;--border:#a4b9cf;--inverted:#fff;--slate:#526e8a;--cluster:#eef3f9;--tile:#fff}
+    .blue{color:#255cbd}.green{color:#007569}.violet{color:#6747b3}.amber{color:#aa4d11}.red{color:#af3947}.ink{color:var(--ink)}.gray{color:var(--slate)}
+    .page{fill:var(--bg);stroke:var(--outline);stroke-width:1.8}.panel{fill:var(--cluster);stroke:var(--border);stroke-width:1.5;stroke-dasharray:6 5}
+    .node{fill:var(--surface);stroke:currentColor;stroke-opacity:.62;stroke-width:1.8}
+    text{font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif;text-anchor:middle;font-size:18px;font-weight:600;fill:var(--ink)}
+    .sub{font-size:17px;font-weight:400;fill:var(--soft)}.head{font-size:17px;fill:var(--soft)}.badge{font-size:16px;fill:currentColor}
+    .edge,.glyph{stroke:currentColor;stroke-width:2.65;fill:none;stroke-linecap:round;stroke-linejoin:round}
+    .dash{stroke-dasharray:7 6}.edge-bg{stroke:var(--bg);stroke-width:6;fill:none}.arrow{fill:currentColor;stroke:currentColor;stroke-width:1;stroke-linejoin:round}
+    .well{fill:currentColor;fill-opacity:.10}.pill{fill:var(--tile);stroke:currentColor;stroke-opacity:.36;stroke-width:1.2}
+    .ink .node{fill:var(--ink);stroke:var(--ink)}.ink text{fill:var(--inverted)}.ink use{color:var(--inverted)}.ink .well{fill:var(--inverted);fill-opacity:.15}
+    @media(prefers-color-scheme:dark){
+      svg{--bg:#0e1928;--outline:#344862;--surface:#1a2b41;--ink:#e2efff;--soft:#c4d4e9;--border:#526b88;--inverted:#10213a;--slate:#a3bad2;--cluster:#132235;--tile:#14243a}
+      .blue{color:#94baff}.green{color:#64dfc6}.violet{color:#c4adff}.amber{color:#ffbc7f}.red{color:#ff9eac}
+    }
+  </style>
+  <defs>
+    <g id="i-bars" class="glyph"><path d="M7 5v36h36M15 32v-9m11 9V9m11 23V17" stroke-width="4"/></g>
+    <g id="i-check" class="glyph"><circle cx="24" cy="24" r="20"/><path d="m14 24 7 7 14-15"/></g>
+    <g id="i-doc" class="glyph"><path d="M10 4h19l9 9v31H10zM28 4v11h10M16 22h15M16 29h15M16 36h9"/></g>
+    <g id="i-grid" class="glyph"><rect x="5" y="5" width="38" height="38" rx="5"/><path d="M5 17h38M5 30h38M18 5v38m13-38v38"/></g>
+    <g id="i-pen" class="glyph"><path d="M6 42l3-13L35 3l10 10-26 26-13 3ZM28 10l10 10M9 29l10 10M26 43h17"/></g>
+  </defs>
+  <rect x="1" y="1" width="623" height="527" rx="22" class="page"/>
+  <g transform="translate(26 26)">
+    <g class="gray"><path d="M294.5,68.26 C294.5,77.73 294.5,88.27 294.5,98.55" class="edge-bg"/><path d="M294.5,68.26 C294.5,77.73 294.5,88.27 294.5,98.55" class="edge"/><polygon class="arrow" points="298.11,98.54 294.5,108.84 290.9,98.54"/></g>
+    <g class="gray"><path d="M294.5,189.39 C294.5,198.92 294.5,209.43 294.5,219.84" class="edge-bg"/><path d="M294.5,189.39 C294.5,198.92 294.5,209.43 294.5,219.84" class="edge"/><polygon class="arrow" points="298.11,219.65 294.5,229.95 290.9,219.65"/></g>
+    <g class="gray"><path d="M242.88,333.37 C231.09,344.52 218.45,356.49 206.29,368" class="edge-bg"/><path d="M242.88,333.37 C231.09,344.52 218.45,356.49 206.29,368" class="edge"/><polygon class="arrow" points="209.03,370.37 199.07,374.84 204.08,365.14"/></g>
+    <g class="gray"><path d="M346.12,333.37 C357.91,344.52 370.55,356.49 382.71,368" class="edge-bg"/><path d="M346.12,333.37 C357.91,344.52 370.55,356.49 382.71,368" class="edge"/><polygon class="arrow" points="384.92,365.14 389.93,374.84 379.97,370.37"/></g>
+    <g class="ink"><rect class="node" x="221.5" y="0" width="146" height="68" rx="14"/><circle class="well" cx="252.5" cy="34" r="20"/><use xlink:href="#i-doc" transform="translate(239.3,20.8) scale(.55)"/><text x="315.5" y="40" class="main">Human</text></g>
+    <g class="green"><rect class="node" x="157.5" y="113" width="274" height="76" rx="14"/><circle class="well" cx="188.5" cy="151" r="20"/><use xlink:href="#i-grid" transform="translate(175.3,137.8) scale(.55)"/><text x="315.5" y="145.5" class="main">Atlas · CEO</text><text x="315.5" y="168.5" class="sub">Single point of contact</text></g>
+    <g class="green"><rect class="node" x="148" y="234" width="293" height="99" rx="14"/><circle class="well" cx="179" cy="283.5" r="20"/><use xlink:href="#i-pen" transform="translate(165.8,270.3) scale(.55)"/><text x="315.5" y="266.5" class="main">Mara · Project manager</text><text x="315.5" y="289.5" class="sub">Writes specifications and</text><text x="315.5" y="312.5" class="sub">routes work</text></g>
+    <g class="green"><rect class="node" x="0" y="378" width="289" height="99" rx="14"/><circle class="well" cx="31" cy="427.5" r="20"/><use xlink:href="#i-check" transform="translate(17.8,414.3) scale(.55)"/><text x="165.5" y="410.5" class="main">Theo · Engineer</text><text x="165.5" y="433.5" class="sub">Builds and maintains the</text><text x="165.5" y="456.5" class="sub">tracker</text></g>
+    <g class="green"><rect class="node" x="316" y="378" width="257" height="99" rx="14"/><circle class="well" cx="347" cy="427.5" r="20"/><use xlink:href="#i-bars" transform="translate(333.8,414.3) scale(.55)"/><text x="465.5" y="410.5" class="main">Ren · Operations</text><text x="465.5" y="433.5" class="sub">Monitors output and</text><text x="465.5" y="456.5" class="sub">reports changes</text></g>
+  </g>
+</svg>

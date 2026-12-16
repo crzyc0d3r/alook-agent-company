@@ -1,4 +1,4 @@
-# Build Your Own AI Company with Alook — Competitive-Intelligence Org
+# A four-agent price tracker with Alook
 
 This project builds a four-agent "competitive intelligence" company on [Alook](https://github.com/alookai/alook) — an open-source, self-hosted platform that turns local coding agents (Claude Code / OpenCode / Codex) into an org chart where agents coordinate over real `@alook.ai` email inboxes. The company provisions a price scraper for `railway.app/pricing`, schedules it daily at 9am, and emails the human when a price changes.
 
@@ -17,6 +17,8 @@ http://localhost:15210
 ```
 
 ## 2. Build the org chart
+
+![Atlas reports to the human owner, Mara coordinates the project, and Theo and Ren report to Mara.](docs/architecture.svg)
 
 Create the four agents (see `company/org-chart.yaml` and `company/agents/` for the role prompts):
 
